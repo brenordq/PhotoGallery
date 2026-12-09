@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ECEFF1"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/my_favorite_memories"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="#263238"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowCount="3"
+            android:alignmentMode="alignMargins"
+            android:useDefaultMargins="true">
+
+            <ImageView
+                android:src="@drawable/photo1"
+                android:id="@+id/image1"
+                android:layout_width="0dp"
+                android:layout_height="145dp"
+                android:layout_columnWeight="1"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/gallery_photo_1" />
+
+            <ImageView
+                android:src="@drawable/photo2"
+                android:id="@+id/image2"
+                android:layout_width="0dp"
+                android:layout_height="145dp"
+                android:layout_columnWeight="1"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/gallery_photo_2" />
+
+            <ImageView
+                android:src="@drawable/photo3"
+                android:id="@+id/image3"
+                android:layout_width="0dp"
+                android:layout_height="145dp"
+                android:layout_columnWeight="1"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/gallery_photo_3" />
+
+            <ImageView
+                android:src="@drawable/photo4"
+                android:id="@+id/image4"
+                android:layout_width="0dp"
+                android:layout_height="145dp"
+                android:layout_columnWeight="1"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/gallery_photo_4" />
+
+            <ImageView
+                android:src="@drawable/photo5"
+                android:id="@+id/image5"
+                android:layout_width="0dp"
+                android:layout_height="145dp"
+                android:layout_columnWeight="1"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/gallery_photo_5" />
+
+            <ImageView
+                android:src="@drawable/photo6"
+                android:id="@+id/image6"
+                android:layout_width="0dp"
+                android:layout_height="145dp"
+                android:layout_columnWeight="1"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/gallery_photo_6" />
+
+        </GridLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/select_a_photo_to_view_it_larger"
+            android:textSize="16sp"
+            android:textColor="#455A64"
+            android:gravity="center"
+            android:padding="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>
